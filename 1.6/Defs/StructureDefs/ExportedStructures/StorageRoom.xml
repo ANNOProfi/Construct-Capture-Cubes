@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <BrokenPlankFramework.StructureDef>
+        <defName>StorageRoom</defName>
+        <label>storage room</label>
+        <description>Storage room</description>
+        <canBePrefab>True</canBePrefab>
+        <cellData>
+            <li>
+                <relativePosition>(0, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, 0)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, -1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, 1)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, 2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, -2)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Door</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>104</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings>
+                    <li>
+                        <def>Shelf</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>65</hitPoints>
+                        <rotation>West</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, 3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, -3)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <floorDef>WoodPlankFloor</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, -4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, 4)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-4, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(4, 0, -5)</relativePosition>
+                <roofDef>RoofConstructed</roofDef>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>WoodLog</stuff>
+                        <hitPoints>195</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+        </cellData>
+    </BrokenPlankFramework.StructureDef>
+</Defs>

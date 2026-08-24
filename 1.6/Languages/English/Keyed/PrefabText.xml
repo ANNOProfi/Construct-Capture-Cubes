@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <CaptureCubePrefabLabel>Construct Cube ({0})</CaptureCubePrefabLabel>
+    <CaptureCubePrefabDescription>A disposable construct cube, preloaded with a structure. Will be destroyed after use.\n\nContains: {0}</CaptureCubePrefabDescription>
+</LanguageData>

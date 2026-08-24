@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <BrokenPlankFramework.StructureDef>
+        <defName>GeneratorRoom</defName>
+        <label>generator room</label>
+        <description>generator room</description>
+        <canBePrefab>True</canBePrefab>
+        <isThrowable>true</isThrowable>
+        <cellData>
+            <li>
+                <relativePosition>(0, 0, 0)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 0)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>FirefoamPopper</def>
+                        <hitPoints>50</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 0)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 0)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 0)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>Battery</def>
+                        <hitPoints>100</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 1)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>Battery</def>
+                        <hitPoints>100</hitPoints>
+                        <rotation>East</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 2)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, -3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>Autodoor</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>160</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>ChemfuelPoweredGenerator</def>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 3)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 4)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings>
+                    <li>
+                        <def>PowerConduit</def>
+                        <hitPoints>80</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 4)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 4)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 4)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 4)</relativePosition>
+                <floorDef>Concrete</floorDef>
+                <buildings />
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 0)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 0)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -1)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 1)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -1)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 1)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -2)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -2)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 2)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 2)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, -3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 3)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(0, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 4)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 4)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-1, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(1, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(2, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-2, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(3, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+            <li>
+                <relativePosition>(-3, 0, 5)</relativePosition>
+                <buildings>
+                    <li>
+                        <def>Wall</def>
+                        <stuff>Steel</stuff>
+                        <hitPoints>300</hitPoints>
+                        <rotation>North</rotation>
+                    </li>
+                </buildings>
+                <items />
+            </li>
+        </cellData>
+    </BrokenPlankFramework.StructureDef>
+</Defs>

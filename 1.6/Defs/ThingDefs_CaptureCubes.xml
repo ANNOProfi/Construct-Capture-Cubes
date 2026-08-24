@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef Abstract="True" ParentName="CrateBase" Name="CCC_CaptureCubeBase">
+        <thingClass>Building</thingClass>
+        <size>(1,1)</size>
+        <fillPercent>0.40</fillPercent>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1,1)</drawSize>
+            <shadowData>
+                <volume>(0.65,0.45,0.8)</volume>
+            </shadowData>
+            <drawRotated>false</drawRotated>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>1000</WorkToBuild>
+            <Mass>20</Mass>
+            <Flammability>0</Flammability>
+            <MarketValue>500</MarketValue>
+        </statBases>
+		<stackLimit>1</stackLimit>
+		<tradeability>All</tradeability>
+		<tradeNeverGenerateStacked>true</tradeNeverGenerateStacked>
+		<tradeNeverStack>true</tradeNeverStack>
+        <building>
+            <canPlaceOverImpassablePlant>true</canPlaceOverImpassablePlant>
+            <ai_chillDestination>false</ai_chillDestination>
+            <wakeDormantPawnsOnConstruction>false</wakeDormantPawnsOnConstruction>
+            <artificialForMeditationPurposes>true</artificialForMeditationPurposes>
+            <buildingTags>
+                <li>Misc</li>
+            </buildingTags>
+        </building>
+        <designationCategory>Misc</designationCategory>
+        <minifiedDef>MinifiedThing</minifiedDef>
+		<thingSetMakerTags>
+			<li>NotForGuests</li>
+			<li>RewardStandardMidFreq</li>
+		</thingSetMakerTags>
+		<techLevel>Industrial</techLevel>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <killedLeavings>
+            <ChunkSlagSteel>2</ChunkSlagSteel>
+        </killedLeavings>
+        <placeWorkers>
+            <li>BrokenPlankFramework.PlaceWorker_BuildingPackager</li>
+        </placeWorkers>
+        <tickerType>Normal</tickerType>
+    </ThingDef>
+
+    <ThingDef ParentName="CCC_CaptureCubeBase">
+        <defName>CCC_CaptureCubeAdvanced</defName>
+        <label>advanced construct cube</label>
+        <description>test</description>
+        <graphicData>
+            <texPath>ConstructCaptureCubes/Things/Building/Building_CaptureCubeAdvanced</texPath>
+        </graphicData>
+        <costList>
+            <Steel>50</Steel>
+        </costList>
+        <comps>
+            <li Class="BrokenPlankFramework.CompProperties_BuildingPackager">
+                <radius>10</radius>
+                <effect>ConstructMetal</effect>
+                <interval>60</interval>
+                <canPackage>true</canPackage>
+                <canAdjust>true</canAdjust>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!--<ThingDef>
+        <defName>BPF_PackagerThrowable</defName>
+        <label>DevItem example packager equipment</label>
+        <description>Example packager equipment</description>
+        <thingClass>ThingWithComps</thingClass>
+        <category>Item</category>
+        <tickerType>Normal</tickerType>
+        <graphicData>
+            <texPath>Things/Item/Equipment/WeaponRanged/Grenades</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <uiIconScale>1.3</uiIconScale>
+        <soundInteract>Interact_Grenade</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <statBases>
+            <Mass>1</Mass>
+            <RangedWeapon_Cooldown>2.66</RangedWeapon_Cooldown>
+        </statBases>
+        <verbs>
+            <li>
+                <label>package</label>
+                <verbClass>BrokenPlankFramework.Verb_LaunchProjectilePackager</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <range>12.9</range>
+                <warmupTime>1.5</warmupTime>
+                <forcedMissRadius>0</forcedMissRadius>
+                <noiseRadius>4</noiseRadius>
+                <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+                <soundCast>ThrowGrenade</soundCast>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+                <defaultProjectile>Proj_Packager</defaultProjectile>
+                <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+                <burstShotCount>1</burstShotCount>
+                <onlyManualCast>true</onlyManualCast>
+                <violent>false</violent>
+            </li>
+        </verbs>
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+            <li>
+                <compClass>CompEquippable</compClass>
+            </li>
+            <li Class="BrokenPlankFramework.CompProperties_BuildingPackager">
+                <compClass>BrokenPlankFramework.CompBuildingPackagerThrowable</compClass>
+                <effect>ConstructMetal</effect>
+                <interval>5</interval>
+                <structure>ExampleStructure</structure>
+                <destroyAfterUnpackage>true</destroyAfterUnpackage>
+            </li>
+        </comps>
+    </ThingDef>-->
+
+    <ThingDef ParentName="BaseGrenadeProjectile">
+        <defName>CCC_Proj_Packager</defName>
+        <label>packager projectile</label>
+        <thingClass>BrokenPlankFramework.Projectile_Packager</thingClass>
+        <graphicData>
+            <texPath>ConstructCaptureCubes/Things/Projectile/CaptureCubeThrowable</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(0.5, 0.5)</drawSize>
+        </graphicData>
+    </ThingDef>
+</Defs>

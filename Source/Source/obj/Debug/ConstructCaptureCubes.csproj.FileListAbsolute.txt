@@ -1,0 +1,8 @@
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\1.6\Assemblies\Construct Capture Cubes.dll
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.csproj.AssemblyReference.cache
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.GeneratedMSBuildEditorConfig.editorconfig
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.AssemblyInfoInputs.cache
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.AssemblyInfo.cs
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.csproj.CoreCompileInputs.cache
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\1.6\Assemblies\ConstructCaptureCubes.dll
+D:\ANNOP\Steam\steamapps\common\RimWorld\Mods\Construct Capture Cubes\Source\Source\obj\Debug\ConstructCaptureCubes.dll
